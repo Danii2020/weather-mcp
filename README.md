@@ -75,4 +75,4 @@ Claude will display the results returned by the server. You can experiment with 
 
 ## Video Tutorial
 
-For a step-by-step walkthrough, watch the author’s YouTube tutorial *“Master MCP: Build a Python Weather Server for LLMs”* at [https://youtu.be/Pu5Q2dDwR9w](https://youtu.be/Pu5Q2dDwR9w). The video shows how to set up `uv`, code the server, and connect it to Claude Desktop.
+For a step-by-step walkthrough, watch the author’s YouTube tutorial *“Learn MCP from Scratch and Build an MCP Server with Python!”* at [https://youtu.be/Pu5Q2dDwR9w](https://youtu.be/Pu5Q2dDwR9w). The video shows how to set up `uv`, code the server, and connect it to Claude Desktop.
