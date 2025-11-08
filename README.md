@@ -1,6 +1,10 @@
 # Weather MCP Server
 
-This project implements a Model Context Protocol (MCP) server that provides real-time weather forecasts and alerts. It is built using the Python MCP SDK and the National Weather Service (NWS) API. The server fetches data (forecasts, alerts, observations, etc.) from the NWS API and exposes them as MCP tools that AI assistants (e.g. Claude) can call. In short, it allows you to ask Claude questions like “What are the weather alerts in CA?” or “What’s the forecast for 37.77, -122.42?”, and the server will return up-to-date information.
+This project implements a Model Context Protocol (MCP) server that provides real-time weather forecasts and alerts. It is built using the Python MCP SDK and the National Weather Service (NWS) API. The server fetches data (forecasts, alerts, observations, etc.) from the NWS API and exposes them as MCP tools that AI assistants (e.g. Claude) can call. In short, it allows you to ask Claude questions like "What are the weather alerts in CA?" or "What's the forecast for 37.77, -122.42?", and the server will return up-to-date information.
+
+<a href="https://glama.ai/mcp/servers/@Danii2020/weather-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Danii2020/weather-mcp/badge" alt="Weather Server MCP server" />
+</a>
 
 ## Prerequisites
 
@@ -39,7 +43,7 @@ This will launch the server (using `uv` to manage the environment). The terminal
 
 ## Configuring Claude for Desktop
 
-To let **Claude for Desktop** use this weather server, you must add it as an MCP server in Claude’s config.
+To let **Claude for Desktop** use this weather server, you must add it as an MCP server in Claude's config.
 
 * **Platform support:** Claude Desktop is available for **macOS and Windows only** (Linux is not supported).
 * **Config file location:** Find or create the file:
@@ -62,17 +66,17 @@ To let **Claude for Desktop** use this weather server, you must add it as an MCP
 
   * Replace `/full/path/to/uv` with the absolute path of the `uv` executable. You can find this by running `which uv` on macOS or Linux, or `where uv` on Windows.
   * Replace `/full/path/to/weather` with the full path to the `weather` project directory on your machine.
-* Save the file and **restart Claude for Desktop**. In Claude, open the Developer settings and ensure the “weather” server appears under available MCP servers. You can now select it in your conversation.
+* Save the file and **restart Claude for Desktop**. In Claude, open the Developer settings and ensure the "weather" server appears under available MCP servers. You can now select it in your conversation.
 
 ## Usage Examples
 
 Once the server is running and Claude is configured, you can ask Claude to use the weather tools. For example:
 
-* **Weather Alerts:** Ask *“What are the current weather alerts in CA?”* (the server’s `get_alerts` tool will fetch alerts from NWS).
-* **Forecast:** Ask *“What’s the 5-day forecast for latitude 47.6, longitude -122.3?”* (the server’s `get_forecast` tool will retrieve the forecast).
+* **Weather Alerts:** Ask *"What are the current weather alerts in CA?"* (the server's `get_alerts` tool will fetch alerts from NWS).
+* **Forecast:** Ask *"What's the 5-day forecast for latitude 47.6, longitude -122.3?"* (the server's `get_forecast` tool will retrieve the forecast).
 
 Claude will display the results returned by the server. You can experiment with different state codes or coordinates as needed.
 
 ## Video Tutorial
 
-For a step-by-step walkthrough, watch the author’s YouTube tutorial *“Learn MCP from Scratch and Build an MCP Server with Python!”* at [https://youtu.be/Pu5Q2dDwR9w](https://youtu.be/Pu5Q2dDwR9w). The video shows how to set up `uv`, code the server, and connect it to Claude Desktop.
+For a step-by-step walkthrough, watch the author's YouTube tutorial *"Learn MCP from Scratch and Build an MCP Server with Python!"* at [https://youtu.be/Pu5Q2dDwR9w](https://youtu.be/Pu5Q2dDwR9w). The video shows how to set up `uv`, code the server, and connect it to Claude Desktop.
